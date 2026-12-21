@@ -1,0 +1,33 @@
+{
+ "n": 3698,
+ "name": "Place Memory & Travel Journals Elevation & Effort Estimator",
+ "function": "estimates effort for journal places with a Naismith-style model: time, climb per km, effort score and energy",
+ "palette": "#c084fc",
+ "layout": "split",
+ "port": 36980,
+ "defaults": [
+  15.0,
+  300.0,
+  240,
+  8.0
+ ],
+ "result": [
+  3.63,
+  20.0,
+  22.8,
+  1317.0
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Total ascent (m)",
+  "Total descent (m)",
+  "Pack / load (kg)"
+ ],
+ "outputs": [
+  "Naismith-style time (hours)",
+  "Climb per km (m/km)",
+  "Effort score",
+  "Energy estimate (kcal)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 108 #c084fc60 108 26 72 26 46 A34 34 0 1 1 94 46 #c084fc94 72 60 108 60 108Z\" fill=\"#c084fc\"/><circle cx=\"60\" cy=\"46\" r=\"14\" fill=\"#0b0f14\"/></svg>"
+}
