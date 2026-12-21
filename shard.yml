@@ -1,0 +1,10 @@
+name: ara3698
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Place Memory & Travel Journals Elevation & Effort Estimator — estimates effort for journal places with a Naismith-style model: time, climb per km, effort score and energy (ARA 3698, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3698:
+    main: src/main.cr
